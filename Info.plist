@@ -13,6 +13,7 @@
     <key>LSMinimumSystemVersion</key>       <string>14.0</string>
     <key>LSUIElement</key>                  <true/>
     <key>NSHighResolutionCapable</key>      <true/>
+    <key>CFBundleIconFile</key>           <string>Vidget</string>
     <key>CFBundleURLTypes</key>
     <array>
         <dict>

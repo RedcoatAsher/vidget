@@ -1,3 +1,5 @@
+<p align="center"><img src="Assets/icon-1024.png" width="128" alt="Vidget icon"></p>
+
 # Vidget
 
 A macOS desktop widget that plays YouTube videos (plus experimental Ace Stream support). Right-click → **Edit Widget…**,
@@ -114,6 +116,7 @@ Sources/Shared/
   VidgetShared.swift   app-group id + NowPlaying record shared with the widget
 Sources/VidgetWidget/
   VidgetWidget.swift   WidgetKit "now playing" tile for the gallery
+Assets/                icon.svg (source) → icon-1024.png → Vidget.icns (make-icns.sh)
 project.yml            xcodegen spec (app + widget extension)
 build.sh / release.sh  dev build / signed+notarized release
 ```

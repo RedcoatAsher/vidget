@@ -22,6 +22,8 @@ targets:
     sources:
       - Sources/Vidget
       - Sources/Shared
+      - path: Assets/Vidget.icns
+        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.redcoatasher.vidget

@@ -95,13 +95,13 @@ struct VidgetWidgetView: View {
                 } else {
                     Image(systemName: "play.rectangle.fill")
                         .font(.system(size: 24))
-                        .foregroundStyle(.white.opacity(0.9))
+                        .foregroundStyle(.white)
                     Text("Open Vidget")
                         .font(.system(size: 13, weight: .semibold))
                         .foregroundStyle(.white)
                     Text("Paste a YouTube link to start.")
                         .font(.system(size: 11))
-                        .foregroundStyle(.white.opacity(0.7))
+                        .foregroundStyle(.white.opacity(0.85))
                 }
             }
             .padding(14)
@@ -110,7 +110,7 @@ struct VidgetWidgetView: View {
     }
 
     private var emptyBackground: some View {
-        LinearGradient(colors: [Color(red: 0.16, green: 0.16, blue: 0.2), .black],
+        LinearGradient(colors: [Color(red: 0.85, green: 1.0, blue: 0.24), Color(red: 0.31, green: 0.60, blue: 0.0)],
                        startPoint: .topLeading, endPoint: .bottomTrailing)
     }
 }
