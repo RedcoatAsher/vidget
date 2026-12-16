@@ -17,11 +17,13 @@ grep -q "MARKETING_VERSION: \"$VERSION\"" project.yml || {
 git diff --quiet || { echo "commit your changes first" >&2; exit 1; }
 
 echo "▸ generating project + building (Developer ID)"
+# INJECT_BASE_ENTITLEMENTS=NO: a plain build adds get-task-allow, which notarization rejects
 xcodegen generate --quiet
 rm -rf build/Release
 xcodebuild -project Vidget.xcodeproj -scheme Vidget -configuration Release \
   -destination "platform=macOS,arch=arm64" -derivedDataPath build/Release \
   CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="$IDENTITY" \
+  CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO \
   OTHER_CODE_SIGN_FLAGS="--timestamp --options runtime" build -quiet
 APP=build/Release/Build/Products/Release/Vidget.app
 ZIP=build/Vidget-$VERSION.zip
